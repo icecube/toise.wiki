@@ -1,0 +1,1 @@
+For instructions about installation and using toise for your physics, please see the [README](https://github.com/icecube/toise#readme)
